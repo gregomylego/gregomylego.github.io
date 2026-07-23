@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Content Design System — Greg Martin</title>
+<meta name="description" content="Case study: standardizing tone and message patterns across UI components, and bringing AI into the editorial workflow.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23143a5e'/%3E%3Cpath d='M28,28 L46,28 A9,9 0 0 1 64,28 L82,28 L82,46 A9,9 0 0 0 82,64 L82,82 L28,82 Z' fill='%23d9752e'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a class="nav-brand" href="../index.html">Greg Martin, Product Content Leader</a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false"><span></span></button>
+    <ul class="nav-links">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../resume.html">Resume</a></li>
+      <li><a href="../portfolio.html" aria-current="page">Portfolio</a></li>
+      <li><a href="../testimonials.html">Testimonials</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="cs-hero">
+    <div class="wrap">
+      <p class="eyebrow">Content Design</p>
+      <h1>A Content Design System</h1>
+      <p class="summary">Standardizing message type and tone across every UI component — and bringing content in at the start of the design process instead of the end.</p>
+      <div class="cs-meta">
+        <div><div class="label">Role</div><div class="value">Senior UX Manager, Product Content</div></div>
+        <div><div class="label">Company</div><div class="value">Equinix</div></div>
+        <div><div class="label">Tools</div><div class="value">Figma, Quix Design System, ZeroHeight, enterprise Grammarly</div></div>
+        <div><div class="label">Scope</div><div class="value">Banners, toasts, empty states, cards, modals, tooltips</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap cs-body">
+      <div>
+        <div class="cs-block">
+          <h2><span class="step">1</span> Problem</h2>
+          <p>UI messaging was inconsistent — error banners, toasts, empty states, and modals were each written on the fly, with no shared point of view on tone, structure, or when to use which pattern. Content was too often treated as something that gets "fit into" a design after the fact, which meant rework and churn late in the development cycle.</p>
+        </div>
+
+        <div class="cs-block">
+          <h2><span class="step">2</span> Approach</h2>
+          <p>I led the team in building a content design system that treated messaging as a set of reusable, well-specified components rather than one-off copy.</p>
+          <ul>
+            <li>Defined message type and recommended tone for every UI pattern in use — information banners, alert/error banners, toasts, system banners, empty states, cards, modals, and tooltips — down to header casing, punctuation, and when a full stop is or isn't appropriate.</li>
+            <li>Published the system in the Quix Design System and ZeroHeight so designers and developers could self-serve the right pattern instead of asking a writer each time.</li>
+            <li>Shifted the team to a content-first process: UX writers joined at the UX Content Strategy and Task Flow Messaging stages, not after wireframes were locked, using shared templates for content strategy, terminology review, and UI copy requests.</li>
+            <li>Brought AI into the editorial workflow — enterprise Grammarly tuned for product content (Figma, GitHub, Word, Excel, PPT) enforcing the team's voice, tone, and Equinix Dictionary terms at the point of writing, plus an early GitHub-Actions-based bot (internally nicknamed "GregPT") reviewing repo content for grammar and tone consistency.</li>
+          </ul>
+          <div class="cs-image">
+            <img src="../assets/images/case-studies/content-design-checklist.png" alt="Content design checklist used to review UI messaging before release">
+          </div>
+        </div>
+
+        <div class="cs-block">
+          <h2><span class="step">3</span> Result</h2>
+          <p>Writing quality improved by 90% as measured by the team's own governance and editorial review metrics, and design-development churn dropped as content stopped being an afterthought. In 2023, UX writers applied and presented the content-first approach across 18+ major initiatives — including Notification Center, Bell Drawer, Accessories Catalog, Identity, and Unified Support — and the reusable Figma-to-code plugin born from this work, Content Companion, won the company Hackathon.</p>
+        </div>
+      </div>
+
+      <aside class="cs-sidebar">
+        <h3>Key metrics</h3>
+        <div class="metric-line"><span>Writing quality</span><span class="val">+90%</span></div>
+        <div class="metric-line"><span>UI components standardized</span><span class="val">8</span></div>
+        <div class="metric-line"><span>Content-first initiatives (2023)</span><span class="val">18+</span></div>
+        <div class="metric-line"><span>Hackathon</span><span class="val">Winner, 2022</span></div>
+      </aside>
+    </div>
+  </section>
+
+  <div class="wrap cs-nav-footer">
+    <a href="localization-at-scale.html">← Scaling localization with AI+HT</a>
+    <a href="team-leadership.html">Next: Building a content team that leads →</a>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-row">
+    <p class="footer-copy">© 2026 Greg Martin.</p>
+    <ul class="footer-links">
+      <li><a href="mailto:gregomylego@gmail.com">Email</a></li>
+      <li><a href="tel:+18312959259">831.295.9259</a></li>
+      <li><a href="https://www.linkedin.com/in/gregomylego/" target="_blank" rel="noopener">LinkedIn</a></li>
+    </ul>
+  </div>
+</footer>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

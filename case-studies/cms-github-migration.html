@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Migrating Content to GitHub — Greg Martin</title>
+<meta name="description" content="Case study: replacing a legacy CMS with a GitHub-based content architecture across 15 product applications.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23143a5e'/%3E%3Cpath d='M28,28 L46,28 A9,9 0 0 1 64,28 L82,28 L82,46 A9,9 0 0 0 82,64 L82,82 L28,82 Z' fill='%23d9752e'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a class="nav-brand" href="../index.html">Greg Martin, Product Content Leader</a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false"><span></span></button>
+    <ul class="nav-links">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../resume.html">Resume</a></li>
+      <li><a href="../portfolio.html" aria-current="page">Portfolio</a></li>
+      <li><a href="../testimonials.html">Testimonials</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="cs-hero">
+    <div class="wrap">
+      <p class="eyebrow">Content Operations</p>
+      <h1>Migrating Content to GitHub</h1>
+      <p class="summary">Replacing a legacy, license-heavy CMS with a GitHub-based content architecture that scaled to 15 product applications and 70+ engineering partners — with zero production issues.</p>
+      <div class="cs-meta">
+        <div><div class="label">Role</div><div class="value">Senior UX Manager, Product Content</div></div>
+        <div><div class="label">Company</div><div class="value">Equinix</div></div>
+        <div><div class="label">Tools</div><div class="value">GitHub, GitHub Actions, Figma, JIRA, Smartling</div></div>
+        <div><div class="label">Scale</div><div class="value">67 people, 15 applications</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap cs-body">
+      <div>
+        <div class="cs-block">
+          <h2><span class="step">1</span> Problem</h2>
+          <p>The content team was spending too much time troubleshooting and managing publishing pipelines in an aging, license-heavy CMS. Content and code lived in separate, disconnected systems, which meant every UI copy change was slow to ship, translation hand-offs were manual, and none of it plugged into the engineering org's CI/CD pipelines. As the product portfolio grew, the CMS became a bottleneck rather than an accelerator.</p>
+        </div>
+
+        <div class="cs-block">
+          <h2><span class="step">2</span> Approach</h2>
+          <p>I architected a content structure that separated code and content, moving UI copy into GitHub content repos alongside the codebase. That unlocked automated translation workflows and GitHub Actions that plugged directly into engineering's CI/CD deployment pipelines.</p>
+          <ul>
+            <li>Defined a self-describing key-value naming convention (<code>eqx.product.feature.component.type.location</code>) so any string could be traced to its product, feature, component, and placement without opening the UI.</li>
+            <li>Partnered with 70+ engineering stakeholders across product groups — Marketplace/Discovery, CRH/AM, ECP/Polar, Fabric/NE, Internet Exchange, Identity/Ping, Secure Cab, and Mobile — to migrate repo by repo.</li>
+            <li>Built and shipped a Figma-to-code plugin, <strong>Content Companion</strong>, that automated key-value generation straight from labeled Figma frames — it won the Equinix Hackathon in 2022.</li>
+            <li>Rebuilt the translation hand-off so Smartling could pull directly from GitHub pull requests, with Jira tickets and Figma files attached for full context.</li>
+          </ul>
+        </div>
+
+        <div class="cs-block">
+          <h2><span class="step">3</span> Result</h2>
+          <p>Fifteen product applications moved off the legacy dotCMS platform onto GitHub, migrating 750,000 words with zero production issues. Over 8.7 million words were validated back into GitHub from Smartling as part of the new translation pipeline. Retiring the old platform eliminated multiple CMS licensing fees outright and tightened deployment cycles to a reliable two-month cadence.</p>
+          <p>Just as important: the automation gave the team its time back. UX writers reclaimed an estimated 180 hours per quarter, and the Translation Manager reclaimed roughly 60 hours per quarter — about 24 weeks a year, collectively, redirected from pipeline maintenance into content strategy, design, and higher-value UX content work.</p>
+        </div>
+      </div>
+
+      <aside class="cs-sidebar">
+        <h3>Key metrics</h3>
+        <div class="metric-line"><span>Applications migrated</span><span class="val">15</span></div>
+        <div class="metric-line"><span>Words migrated</span><span class="val">750K</span></div>
+        <div class="metric-line"><span>People involved</span><span class="val">67</span></div>
+        <div class="metric-line"><span>Words validated via Smartling</span><span class="val">8.7M</span></div>
+        <div class="metric-line"><span>Production issues</span><span class="val">0</span></div>
+        <div class="metric-line"><span>Team time reclaimed</span><span class="val">~24 wks/yr</span></div>
+      </aside>
+    </div>
+  </section>
+
+  <div class="wrap cs-nav-footer">
+    <a href="../portfolio.html">← All case studies</a>
+    <a href="appcues-digital-adoption.html">Next: In-app messaging with Appcues →</a>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-row">
+    <p class="footer-copy">© 2026 Greg Martin.</p>
+    <ul class="footer-links">
+      <li><a href="mailto:gregomylego@gmail.com">Email</a></li>
+      <li><a href="tel:+18312959259">831.295.9259</a></li>
+      <li><a href="https://www.linkedin.com/in/gregomylego/" target="_blank" rel="noopener">LinkedIn</a></li>
+    </ul>
+  </div>
+</footer>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

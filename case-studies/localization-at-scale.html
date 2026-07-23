@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Scaling Localization with AI+HT — Greg Martin</title>
+<meta name="description" content="Case study: scaling translation quality and speed with an AI-assisted human translation workflow.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23143a5e'/%3E%3Cpath d='M28,28 L46,28 A9,9 0 0 1 64,28 L82,28 L82,46 A9,9 0 0 0 82,64 L82,82 L28,82 Z' fill='%23d9752e'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a class="nav-brand" href="../index.html">Greg Martin, Product Content Leader</a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false"><span></span></button>
+    <ul class="nav-links">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../resume.html">Resume</a></li>
+      <li><a href="../portfolio.html" aria-current="page">Portfolio</a></li>
+      <li><a href="../testimonials.html">Testimonials</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="cs-hero">
+    <div class="wrap">
+      <p class="eyebrow">Localization</p>
+      <h1>Scaling Localization with AI+HT</h1>
+      <p class="summary">Growing translation coverage from 6 to 18 languages while making it faster, cheaper, and higher context — without losing quality.</p>
+      <div class="cs-meta">
+        <div><div class="label">Role</div><div class="value">Senior UX Manager, Product Content</div></div>
+        <div><div class="label">Company</div><div class="value">Equinix</div></div>
+        <div><div class="label">Tools</div><div class="value">Smartling, Context Capture, Figma, GitHub</div></div>
+        <div><div class="label">Scope</div><div class="value">9M+ words across product applications</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap cs-body">
+      <div>
+        <div class="cs-block">
+          <h2><span class="step">1</span> Problem</h2>
+          <p>Translators were working from stand-alone strings with no way to know where a piece of text actually lived in the product. That lack of context drove constant back-and-forth questions, slowed delivery, and made costly language UAT cycles feel unavoidable for every release. Meanwhile the localization footprint kept growing — more languages, more products — without a way to scale quality or spend efficiently.</p>
+        </div>
+
+        <div class="cs-block">
+          <h2><span class="step">2</span> Approach</h2>
+          <p>I built a localization program around context and a blended AI+human translation workflow, rather than treating translation as a black box handed off to an agency.</p>
+          <ul>
+            <li>Deployed Context Capture so every translation segment linked back to a real-time preview of the UI copy on the UAT environment — translators could see exactly where a string appeared, instead of guessing at meaning from an isolated sentence.</li>
+            <li>Layered in an AI-assisted Human Translation (AIHT) workflow: generative AI produced a natural first-pass translation, then professional linguists reviewed it for accuracy — pairing AI speed with human quality control rather than replacing one with the other.</li>
+            <li>Published localization checklists for designers, UX writers, and developers covering everything from text-expansion-safe layouts to avoiding string concatenation and embedding editable text (not text baked into graphics).</li>
+            <li>Tied translation requirements into the GitHub content pipeline — Jira tickets and Figma links attached to every pull request gave Smartling's translators full visual context automatically.</li>
+          </ul>
+        </div>
+
+        <div class="cs-block">
+          <h2><span class="step">3</span> Result</h2>
+          <p>The program scaled from 6 to 18 supported languages while cutting delivery time by 50% and cost by 40%. In 2023 alone, providing UI context in Smartling drove an over 80% decrease in source-language and translation issues raised by translators and reviewers.</p>
+          <p>On quality: benchmarking AIHT against traditional human translation showed no meaningful quality degradation — a 98.9% MQM score for pure human translation versus 98.8% for AIHT — while AIHT delivered a 26% cost saving per word ($0.13 vs. $0.18). That let the team hold the line on quality while reinvesting the savings into expanding language coverage.</p>
+        </div>
+      </div>
+
+      <aside class="cs-sidebar">
+        <h3>Key metrics</h3>
+        <div class="metric-line"><span>Languages supported</span><span class="val">6 → 18</span></div>
+        <div class="metric-line"><span>Delivery speed</span><span class="val">+50%</span></div>
+        <div class="metric-line"><span>Localization cost</span><span class="val">−40%</span></div>
+        <div class="metric-line"><span>Content issues (2023)</span><span class="val">−80%+</span></div>
+        <div class="metric-line"><span>AIHT quality (MQM)</span><span class="val">98.8%</span></div>
+        <div class="metric-line"><span>AIHT cost savings</span><span class="val">26%</span></div>
+      </aside>
+    </div>
+  </section>
+
+  <div class="wrap cs-nav-footer">
+    <a href="vocabulary-governance.html">← One Vocabulary, One Dictionary</a>
+    <a href="content-design-system.html">Next: A content design system →</a>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-row">
+    <p class="footer-copy">© 2026 Greg Martin.</p>
+    <ul class="footer-links">
+      <li><a href="mailto:gregomylego@gmail.com">Email</a></li>
+      <li><a href="tel:+18312959259">831.295.9259</a></li>
+      <li><a href="https://www.linkedin.com/in/gregomylego/" target="_blank" rel="noopener">LinkedIn</a></li>
+    </ul>
+  </div>
+</footer>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>
